@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hyrio Design Ideas</title>
+
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      padding: 20px;
+      background: #111017;
+      color: white;
+      font-family: Arial, sans-serif;
+    }
+
+    h1, .intro { text-align: center; }
+
+    .intro {
+      color: #aaa6b7;
+      line-height: 1.5;
+    }
+
+    .label {
+      max-width: 370px;
+      margin: 38px auto 12px;
+      color: #c9b8ff;
+      font-size: 19px;
+    }
+
+    .phone {
+      position: relative;
+      overflow: hidden;
+      max-width: 370px;
+      min-height: 570px;
+      margin: auto;
+      padding: 26px 22px;
+      border: 1px solid #393340;
+      border-radius: 32px;
+      background: #09080d;
+      box-shadow: 0 12px 35px #0008;
+    }
+
+    .phone > * {
+      position: relative;
+      z-index: 1;
+    }
+
+    .brand {
+      color: #eae3ff;
+      font-weight: bold;
+      letter-spacing: 4px;
+      font-size: 19px;
+    }
+
+    .muted {
+      color: #a9a2b6;
+      line-height: 1.5;
+      font-size: 14px;
+    }
+
+    .button {
+      display: block;
+      width: 100%;
+      margin-top: 14px;
+      padding: 16px;
+      border: 0;
+      border-radius: 14px;
+      background: #8b54f4;
+      color: white;
+      text-align: center;
+      font-size: 15px;
+      font-weight: bold;
+    }
+
+    .outline {
+      background: #18131f;
+      border: 1px solid #624b85;
+    }
+
+    /* Design 1: Dark Neon */
+    .neon::before {
+      content: "";
+      position: absolute;
+      width: 250px;
+      height: 250px;
+      top: 90px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #772dff;
+      filter: blur(85px);
+      opacity: .55;
+    }
+
+    .neon h2 {
+      margin: 115px 0 14px;
+      font-size: 40px;
+      line-height: 1.1;
+    }
+
+    .neon .button:first-of-type {
+      box-shadow: 0 0 25px #974cff88;
+    }
+
+    /* Design 2: Soft Aura */
+    .soft {
+      text-align: center;
+      background: #0d0b12;
+    }
+
+    .soft::before {
+      content: "";
+      position: absolute;
+      width: 210px;
+      height: 210px;
+      top: 120px;
+      left: 50%;
+      transform: translateX(-50%);
+      border-radius: 50%;
+      background: radial-gradient(circle, #b77aff99, #6d39bd33 45%, transparent 70%);
+      filter: blur(12px);
+    }
+
+    .soft h2 {
+      margin-top: 100px;
+      font-size: 34px;
+      line-height: 1.2;
+    }
+
+    .soft .sparkle {
+      margin: 32px 0;
+      color: #decaff;
+      font-size: 42px;
+    }
+
+    .soft .button {
+      background: #21192c;
+      border: 1px solid #514064;
+      text-align: left;
+    }
+
+    /* Design 3: Marketplace */
+    .market {
+      background: #0d0c12;
+    }
+
+    .top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .avatar {
+      display: grid;
+      place-items: center;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: #5d3a94;
+    }
+
+    .market h2 {
+      margin-top: 38px;
+      font-size: 28px;
+    }
+
+    .search {
+      margin: 22px 0;
+      padding: 15px;
+      border: 1px solid #40334e;
+      border-radius: 14px;
+      color: #aaa1b4;
+      background: #1b1721;
+    }
+
+    .chips {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .chip {
+      padding: 9px 12px;
+      border-radius: 20px;
+      background: #2d2040;
+      color: #decaff;
+      font-size: 12px;
+    }
+
+    .card {
+      margin-top: 14px;
+      padding: 17px;
+      border: 1px solid #3e304c;
+      border-radius: 18px;
+      background: #1a1620;
+    }
+
+    .card strong {
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    .score {
+      color: #c7a3ff;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    .note {
+      margin: 30px auto;
+      max-width: 370px;
+      color: #aaa6b7;
+      font-size: 13px;
+      line-height: 1.5;
+      text-align: center;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Hyrio Design Ideas</h1>
+  <p class="intro">
+    Three possible looks for your app.<br>
+    Scroll down to see them all.
+  </p>
+
+  <h2 class="label">1. Dark Neon</h2>
+  <section class="phone neon">
+    <div class="brand">HYRIO ✦</div>
+    <h2>Work starts<br>with people.</h2>
+    <p class="muted">
+      Find talent. Discover opportunities.
+      Make something great.
+    </p>
+    <button class="button">Find a worker →</button>
+    <button class="button outline">I want to work →</button>
+  </section>
+
+  <h2 class="label">2. Soft Aura</h2>
+  <section class="phone soft">
+    <div class="brand">HYRIO</div>
+    <h2>Your work.<br>Your people.</h2>
+    <div class="sparkle">✧</div>
+    <p class="muted">
+      A little connection can create<br>
+      something wonderful.
+    </p>
+    <button class="button">Find a worker &nbsp; →</button>
+    <button class="button">Find work &nbsp; →</button>
+  </section>
+
+  <h2 class="label">3. Premium Marketplace</h2>
+  <section class="phone market">
+    <div class="top">
+      <div class="brand">HYRIO</div>
+      <div class="avatar">K</div>
+    </div>
+
+    <h2>Find the right<br>talent for you.</h2>
+    <p class="muted">Discover people who bring ideas to life.</p>
+
+    <div class="search">⌕ &nbsp; Search skills or services</div>
+
+    <p><strong>Explore categories</strong></p>
+    <div class="chips">
+      <span class="chip">Video editing</span>
+      <span class="chip">Design</span>
+      <span class="chip">Writing</span>
+    </div>
+
+    <p style="margin-top: 28px;"><strong>Recommended workers</strong></p>
+
+    <div class="card">
+      <strong>◉ &nbsp; Alex Morgan</strong>
+      <div class="muted">Video editor · 3 years experience</div>
+      <p class="score">94% accuracy · 12 reviews</p>
+      <div class="muted">View profile →</div>
+    </div>
+  </section>
+
+  <p class="note">
+    These are design previews with sample information.
+    The buttons do not work yet.
+  </p>
+</body>
+  </html>
