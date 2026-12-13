@@ -153,6 +153,10 @@ public class MainActivity extends Activity {
         addText("Choose how you want to use Hyrio.", 19, dark, true);
         addButton("I need to hire someone", this::clientHome);
         addButton("I am a worker", this::workerForm);
+                addText("Sample jobs", 19, dark, true);
+        addCard("Logo for a bakery", "Budget Rs. 2,000 · 3 days");
+        addCard("Instagram post pack (10 posts)", "Budget Rs. 1,500 · 4 days");
+        addCard("YouTube thumbnail design", "Budget Rs. 500 per thumbnail · 1 day");
 
         addText(
                 "This is a demo. It does not save or send information yet. " +
