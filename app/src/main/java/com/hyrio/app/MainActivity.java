@@ -111,6 +111,37 @@ public class MainActivity extends Activity {
         page.addView(button, params);
     }
 
+    private  void addCard(String title, String details) {
+        LinearLayout card = new LinearLayout(this);
+        card.setOrientation(LinearLayout.VERTICAL);
+        card.setPadding(dp(16), dp(14), dp(16), dp(14));
+
+        GradientDrawable shape = new GradientDrawable();
+        shape.setColor(Color.WHITE);
+        shape.setCornerRadius(dp(14));
+        shape.setStroke(dp(1), Color.rgb(225, 230, 240));
+        card.setBackground(shape);
+
+        TextView name = new TextView(this);
+        name.setText(title);
+        name.setTextSize(17);
+        name.setTextColor(dark);
+        name.setTypeface(null, Typeface.BOLD);
+        card.addView(name);
+
+        TextView info = new TextView(this);
+        info.setText(details);
+        info.setTextSize(14);
+        info.setTextColor(gray);
+        card.addView(info);
+
+        LinearLayout.LayoutParams params = new LinearLayout.LayoutParams(
+                ViewGroup.LayoutParams.MATCH_PARENT,
+                ViewGroup.LayoutParams.WRAP_CONTENT
+        );
+        params.topMargin = dp(10);
+        page.addView(card, params);
+     } 
     private String value(EditText input) {
         String result = input.getText().toString().trim();
         return result.isEmpty() ? "(not entered)" : result;
